@@ -4,6 +4,16 @@
   "hours_this_year": 105,
   "reading": [
     {
+      "id": "hc-2032367",
+      "title": "Enshittification",
+      "author": "Cory Doctorow",
+      "cover": "https://assets.hardcover.app/edition/32209337/825022aba6548731b3171ce509f5f469ed903d2a.jpeg",
+      "narrator": "",
+      "minutes": 0,
+      "pages": 352,
+      "note": ""
+    },
+    {
       "id": "hc-375634",
       "title": "Sapiens",
       "author": "Yuval Noah Harari",
@@ -66,16 +76,6 @@
       "note": ""
     },
     {
-      "id": "hc-443162",
-      "title": "This Is How They Tell Me the World Ends",
-      "author": "Nicole Perlroth",
-      "cover": "https://assets.hardcover.app/edition/14990859/b89f175c6897c831e21ff08f7b1e4ea34aedbe6a.jpeg",
-      "narrator": "Allyson Ryan",
-      "minutes": 1112,
-      "pages": 505,
-      "note": ""
-    },
-    {
       "id": "hc-510553",
       "title": "The Pentagon's Brain",
       "author": "Annie Jacobsen",
@@ -113,16 +113,6 @@
       "narrator": "Hannah Ritchie",
       "minutes": 417,
       "pages": 215,
-      "note": ""
-    },
-    {
-      "id": "hc-1350727",
-      "title": "Christian Atheism",
-      "author": "Slavoj Žižek",
-      "cover": "https://assets.hardcover.app/external_data/60477642/5cbd974618fa9bc3a6c60ec0cc754c5bea490c4c.jpeg",
-      "narrator": "Joe Jameson",
-      "minutes": 682,
-      "pages": 313,
       "note": ""
     }
   ],
