@@ -2,6 +2,17 @@
   "year": 2026,
   "books": [
     {
+      "id": "hc-445227",
+      "title": "Intimacies",
+      "author": "Katie Kitamura",
+      "cover": "https://assets.hardcover.app/external_data/1460251/20539ac2bea1829cc57a0895a791c3bd39f60291.jpeg",
+      "rating": 5.0,
+      "date": "2026-11-30",
+      "pages": 0,
+      "published": 2021,
+      "avg_rating": 3.67
+    },
+    {
       "id": "hc-2275229",
       "title": "The Things We Never Say",
       "author": "Elizabeth Strout",
@@ -131,7 +142,7 @@
       "date": "2026-10-14",
       "pages": 372,
       "published": 2026,
-      "avg_rating": 4.12
+      "avg_rating": 4.13
     },
     {
       "id": "26893819",
@@ -505,7 +516,7 @@
       "date": "2026-06-23",
       "pages": 558,
       "published": 1992,
-      "avg_rating": 3.78
+      "avg_rating": 3.75
     },
     {
       "id": "242693052",
@@ -714,7 +725,7 @@
       "date": "2026-04-02",
       "pages": 212,
       "published": 2016,
-      "avg_rating": 3.01
+      "avg_rating": 2.99
     },
     {
       "id": "47624",
