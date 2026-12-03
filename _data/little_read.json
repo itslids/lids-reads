@@ -163,6 +163,14 @@
       "slug": "turkey",
       "reading": [
         {
+          "id": "hc-2161862",
+          "title": "The Invisible Parade",
+          "author": "Leigh Bardugo",
+          "cover": "https://assets.hardcover.app/edition/32426195/f2c1caabf85b088c2433151864fdaee4e6f04b5d.jpeg",
+          "pages": 60,
+          "note": ""
+        },
+        {
           "id": "hc-427305",
           "title": "How the Grinch Stole Christmas!",
           "author": "Dr. Seuss",
@@ -188,6 +196,15 @@
         }
       ],
       "books": [
+        {
+          "id": "hc-3154652",
+          "title": "I Am Oogie Boogie",
+          "author": "Matthew J. Gilbert",
+          "cover": "https://assets.hardcover.app/external_data/4784219/f6c882a13fecbc4d4dc9e67fd19b91fb959b707a.jpeg",
+          "pages": 24,
+          "note": "",
+          "date": "2026-12-03"
+        },
         {
           "id": "hc-1465151",
           "title": "Leina and the Lord of the Toadstools",
