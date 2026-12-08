@@ -2,6 +2,17 @@
   "year": 2026,
   "books": [
     {
+      "id": "hc-592143",
+      "title": "All the Women in My Brain",
+      "author": "Betty Gilpin",
+      "cover": "https://assets.hardcover.app/edition/30560041/59808040._SX98_.jpg",
+      "rating": 3.5,
+      "date": "2026-12-07",
+      "pages": 256,
+      "published": 2022,
+      "avg_rating": 3.94
+    },
+    {
       "id": "hc-1603973",
       "title": "Audition",
       "author": "Katie Kitamura",
@@ -76,7 +87,7 @@
       "date": "2026-11-10",
       "pages": 361,
       "published": 2026,
-      "avg_rating": 4.23
+      "avg_rating": 4.22
     },
     {
       "id": "hc-45874",
@@ -153,7 +164,7 @@
       "date": "2026-10-14",
       "pages": 372,
       "published": 2026,
-      "avg_rating": 4.11
+      "avg_rating": 4.12
     },
     {
       "id": "26893819",
@@ -387,17 +398,6 @@
       "avg_rating": 3.36
     },
     {
-      "id": "199635125",
-      "title": "Rejection",
-      "author": "Tony Tulathimutte",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1757697215l/199635125._SY475_.jpg",
-      "rating": 5.0,
-      "date": "2026-07-14",
-      "pages": 272,
-      "published": 2024,
-      "avg_rating": 3.95
-    },
-    {
       "id": "238873074",
       "title": "Vigil",
       "author": "George Saunders",
@@ -407,6 +407,17 @@
       "pages": 179,
       "published": 2026,
       "avg_rating": 3.38
+    },
+    {
+      "id": "199635125",
+      "title": "Rejection",
+      "author": "Tony Tulathimutte",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1757697215l/199635125._SY475_.jpg",
+      "rating": 5.0,
+      "date": "2026-07-14",
+      "pages": 272,
+      "published": 2024,
+      "avg_rating": 3.95
     },
     {
       "id": "7631105",
@@ -442,17 +453,6 @@
       "avg_rating": 4.29
     },
     {
-      "id": "674155",
-      "title": "Chronicle of a Death Foretold",
-      "author": "Gabriel García Márquez",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1323027404l/674155.jpg",
-      "rating": 4.0,
-      "date": "2026-07-05",
-      "pages": 130,
-      "published": 1981,
-      "avg_rating": 3.87
-    },
-    {
       "id": "126262032",
       "title": "So Late in the Day",
       "author": "Claire Keegan",
@@ -464,15 +464,15 @@
       "avg_rating": 3.9
     },
     {
-      "id": "61022861",
-      "title": "Foster",
-      "author": "Claire Keegan",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1733564724l/61022861._SY475_.jpg",
-      "rating": 5.0,
-      "date": "2026-07-04",
-      "pages": 128,
-      "published": 2010,
-      "avg_rating": 4.3
+      "id": "674155",
+      "title": "Chronicle of a Death Foretold",
+      "author": "Gabriel García Márquez",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1323027404l/674155.jpg",
+      "rating": 4.0,
+      "date": "2026-07-05",
+      "pages": 130,
+      "published": 1981,
+      "avg_rating": 3.87
     },
     {
       "id": "238226942",
@@ -483,7 +483,18 @@
       "date": "2026-07-04",
       "pages": 391,
       "published": 2026,
-      "avg_rating": 3.77
+      "avg_rating": 3.78
+    },
+    {
+      "id": "61022861",
+      "title": "Foster",
+      "author": "Claire Keegan",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1733564724l/61022861._SY475_.jpg",
+      "rating": 5.0,
+      "date": "2026-07-04",
+      "pages": 128,
+      "published": 2010,
+      "avg_rating": 4.3
     },
     {
       "id": "58662236",
@@ -527,7 +538,7 @@
       "date": "2026-06-23",
       "pages": 558,
       "published": 1992,
-      "avg_rating": 3.7
+      "avg_rating": 3.71
     },
     {
       "id": "242693052",
@@ -747,7 +758,7 @@
       "date": "2026-03-31",
       "pages": 552,
       "published": 2001,
-      "avg_rating": 4.26
+      "avg_rating": 4.27
     },
     {
       "id": "150373",
@@ -901,7 +912,7 @@
       "date": "2026-02-07",
       "pages": 208,
       "published": 1995,
-      "avg_rating": 4.14
+      "avg_rating": 4.15
     },
     {
       "id": "56791389",
@@ -989,7 +1000,7 @@
       "date": "2026-01-06",
       "pages": 227,
       "published": 1953,
-      "avg_rating": 3.94
+      "avg_rating": 3.93
     },
     {
       "id": "211004089",
@@ -1011,7 +1022,7 @@
       "date": "2026-01-01",
       "pages": 335,
       "published": 2020,
-      "avg_rating": 3.48
+      "avg_rating": 3.47
     }
   ]
 }
