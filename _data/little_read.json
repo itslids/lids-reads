@@ -5,6 +5,14 @@
       "slug": "banana",
       "reading": [
         {
+          "id": "hc-374481",
+          "title": "Lord of the Flies",
+          "author": "William Golding",
+          "cover": "https://assets.hardcover.app/editions/5311461/6685526815468095-8016155.jpg",
+          "pages": 208,
+          "note": ""
+        },
+        {
           "id": "hc-514157",
           "title": "One Dark Window",
           "author": "Rachel Gillig",
@@ -188,6 +196,15 @@
         }
       ],
       "books": [
+        {
+          "id": "hc-1322887",
+          "title": "Sparkly New Friends: An Acorn Book",
+          "author": "Heather Ayris Burnell",
+          "cover": "https://assets.hardcover.app/external_data/60453388/2b28031b9429704ae8899f0d97274e3812bc7812.jpeg",
+          "pages": 64,
+          "note": "",
+          "date": "2026-12-12"
+        },
         {
           "id": "hc-3154652",
           "title": "I Am Oogie Boogie",

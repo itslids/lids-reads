@@ -1,16 +1,16 @@
 {
   "year": 2026,
-  "finished_this_year": 11,
-  "hours_this_year": 105,
+  "finished_this_year": 12,
+  "hours_this_year": 115,
   "reading": [
     {
-      "id": "hc-2032367",
-      "title": "Enshittification",
-      "author": "Cory Doctorow",
-      "cover": "https://assets.hardcover.app/edition/32209337/825022aba6548731b3171ce509f5f469ed903d2a.jpeg",
-      "narrator": "Cory Doctorow",
-      "minutes": 617,
-      "pages": 352,
+      "id": "hc-3190372",
+      "title": "Jeeves & Wooster",
+      "author": "P.G. Wodehouse",
+      "cover": "https://assets.hardcover.app/external_data/4894965/ca6ab2c06ce312762122f2bc215b25c1edc44e31.jpeg",
+      "narrator": "",
+      "minutes": 0,
+      "pages": 422,
       "note": ""
     },
     {
@@ -117,6 +117,17 @@
     }
   ],
   "books": [
+    {
+      "id": "hc-2032367",
+      "title": "Enshittification",
+      "author": "Cory Doctorow",
+      "cover": "https://assets.hardcover.app/edition/32209337/825022aba6548731b3171ce509f5f469ed903d2a.jpeg",
+      "narrator": "Cory Doctorow",
+      "minutes": 617,
+      "pages": 352,
+      "note": "",
+      "date": "2026-12-12"
+    },
     {
       "id": "hc-63625",
       "title": "The Cuckoo's Egg",
