@@ -70,7 +70,6 @@ permalink: /stats/
 
 <section class="stat-block family">
   <h2 class="section-h">The rest of the family</h2>
-  <p class="stat-note" id="family-note"></p>
   <div class="tiles" id="family-tiles"></div>
   <dl class="facts" id="family-facts"></dl>
 </section>
@@ -331,9 +330,14 @@ permalink: /stats/
     var kidTotal = kids.reduce(function (s, k) { return s + k.n; }, 0);
     if (!kids.length && !half.length) { document.querySelector(".family").hidden = true; return; }
     var base = "{{ site.baseurl }}";
-    document.getElementById("family-note").textContent = "Between me, my kids, and my better half, that's " +
-      plural(n + kidTotal + half.length, "book") + " finished in our house this year.";
     var ft = document.getElementById("family-tiles");
+    var parts = ["me " + fmt(n)].concat(kids.map(function (k) { return k.name + " " + fmt(k.n); }));
+    if (half.length) parts.push("my better half " + fmt(half.length));
+    var tot = el("div", "tile tile-total");
+    tot.appendChild(el("span", "tile-num", fmt(n + kidTotal + half.length)));
+    tot.appendChild(el("span", "tile-label", "family total books"));
+    tot.appendChild(el("span", "tile-sub", parts.length > 2 ? parts.slice(0, -1).join(", ") + ", and " + parts[parts.length - 1] : parts.join(" and ")));
+    ft.appendChild(tot);
     function tile(num, label, sub, href) {
       var d = el("a", "tile tile-link"); d.href = href;
       d.appendChild(el("span", "tile-num", num)); d.appendChild(el("span", "tile-label", label)); d.appendChild(el("span", "tile-sub", sub)); ft.appendChild(d);
