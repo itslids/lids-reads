@@ -171,22 +171,6 @@
       "slug": "turkey",
       "reading": [
         {
-          "id": "hc-2161862",
-          "title": "The Invisible Parade",
-          "author": "Leigh Bardugo",
-          "cover": "https://assets.hardcover.app/edition/32426195/f2c1caabf85b088c2433151864fdaee4e6f04b5d.jpeg",
-          "pages": 60,
-          "note": ""
-        },
-        {
-          "id": "hc-427305",
-          "title": "How the Grinch Stole Christmas!",
-          "author": "Dr. Seuss",
-          "cover": "https://assets.hardcover.app/edition/13824978/c0b65960-6d1d-4688-bc8f-943918e9ce5f.jpg",
-          "pages": 64,
-          "note": ""
-        },
-        {
           "id": "hc-1948290",
           "title": "The Dragonet Prophecy: A Graphic Novel",
           "author": "Tui T. Sutherland",
@@ -197,10 +181,46 @@
       ],
       "books": [
         {
+          "id": "hc-2161862",
+          "title": "The Invisible Parade",
+          "author": "Leigh Bardugo",
+          "cover": "https://assets.hardcover.app/edition/32426195/f2c1caabf85b088c2433151864fdaee4e6f04b5d.jpeg",
+          "pages": 60,
+          "note": "",
+          "date": "2026-12-13"
+        },
+        {
+          "id": "hc-427305",
+          "title": "How the Grinch Stole Christmas!",
+          "author": "Dr. Seuss",
+          "cover": "https://assets.hardcover.app/edition/13824978/c0b65960-6d1d-4688-bc8f-943918e9ce5f.jpg",
+          "pages": 64,
+          "note": "",
+          "date": "2026-12-13"
+        },
+        {
+          "id": "hc-1447736",
+          "title": "Pizza and Taco: Too Cool for School",
+          "author": "Stephen Shaskan",
+          "cover": "https://assets.hardcover.app/edition/31488779/afde64a8b6780e1a380dddd0e72d94909966569a.jpeg",
+          "pages": 73,
+          "note": "",
+          "date": "2026-12-13"
+        },
+        {
+          "id": "hc-2377769",
+          "title": "Cheer Up: An Acorn Book",
+          "author": "Heather Ayris Burnell",
+          "cover": "https://assets.hardcover.app/edition/32641081/529790bdcec2da22583bc655b6f4d99ddb0b887c.jpeg",
+          "pages": 0,
+          "note": "",
+          "date": "2026-12-13"
+        },
+        {
           "id": "hc-1322887",
           "title": "Sparkly New Friends: An Acorn Book",
           "author": "Heather Ayris Burnell",
-          "cover": "https://assets.hardcover.app/external_data/60453388/2b28031b9429704ae8899f0d97274e3812bc7812.jpeg",
+          "cover": "https://assets.hardcover.app/edition/31820055/504d136904b26ee9c6826ff3604d91dfd256e437.jpeg",
           "pages": 64,
           "note": "",
           "date": "2026-12-12"
