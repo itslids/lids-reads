@@ -181,6 +181,15 @@
       ],
       "books": [
         {
+          "id": "hc-10594",
+          "title": "The Berenstain Bears' Lemonade Stand",
+          "author": "Mike Berenstain",
+          "cover": "https://assets.hardcover.app/external_data/60861410/47fa0d5bcd443ee0d1e6bb315698793b25012693.jpeg",
+          "pages": 32,
+          "note": "",
+          "date": "2026-12-15"
+        },
+        {
           "id": "hc-2161862",
           "title": "The Invisible Parade",
           "author": "Leigh Bardugo",
