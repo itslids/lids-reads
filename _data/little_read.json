@@ -27,17 +27,18 @@
           "cover": "https://assets.hardcover.app/edition/1604689/f02307da-ee07-49e1-bf36-eefcddbe156f.jpg",
           "pages": 689,
           "note": ""
-        },
+        }
+      ],
+      "books": [
         {
           "id": "hc-446681",
           "title": "Dungeon Crawler Carl",
           "author": "Matt Dinniman",
-          "cover": "https://assets.hardcover.app/edition/32130845/69028b14-c32e-4028-ad97-ffefa56b432a.png",
+          "cover": "https://assets.hardcover.app/edition/31601422/3a01ea07-01f4-45a2-9940-6fc7e00e0d08.jpeg",
           "pages": 450,
-          "note": ""
-        }
-      ],
-      "books": [
+          "note": "",
+          "date": "2026-12-19"
+        },
         {
           "id": "hc-428990",
           "title": "Destroy Me",
