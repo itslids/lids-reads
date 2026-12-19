@@ -2,6 +2,17 @@
   "year": 2026,
   "books": [
     {
+      "id": "hc-999596",
+      "title": "A Christmas Carol",
+      "author": "Charles Dickens",
+      "cover": "https://assets.hardcover.app/external_data/1191163/c366b5f22249bae226ceb43aff4db5a187c614b3.jpeg",
+      "rating": 5.0,
+      "date": "2026-12-19",
+      "pages": 126,
+      "published": 1843,
+      "avg_rating": 4.07
+    },
+    {
       "id": "hc-2073180",
       "title": "The Ending Writes Itself",
       "author": "Evelyn Clarke",

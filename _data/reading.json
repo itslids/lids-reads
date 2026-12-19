@@ -2,13 +2,19 @@
   "updated": "2026-12-19",
   "year": 2026,
   "goal": 100,
-  "read_this_year": 95,
+  "read_this_year": 96,
   "currently_reading": [
     {
-      "title": "A Christmas Carol",
-      "author": "Charles Dickens",
-      "cover": "https://assets.hardcover.app/external_data/1191163/c366b5f22249bae226ceb43aff4db5a187c614b3.jpeg",
-      "link": "https://hardcover.app/books/a-christmas-carol"
+      "title": "Etna",
+      "author": "Paul Yoon",
+      "cover": "https://assets.hardcover.app/external_data/4200506/7d027c1f3e20d71c7fd9fdab85c423b8f84080a2.jpeg",
+      "link": "https://hardcover.app/books/etna"
+    },
+    {
+      "title": "On the Calculation of Volume (Book I)",
+      "author": "Solvej Balle",
+      "cover": "https://assets.hardcover.app/edition/31587092/87ad151b8936a6b0c71ebeb25dd1e3a9c1aca925.jpeg",
+      "link": "https://hardcover.app/books/on-the-calculation-of-volume-book-i"
     },
     {
       "title": "You Will Not Kill Our Imagination",
@@ -27,12 +33,6 @@
       "author": "Patrick Radden Keefe",
       "cover": "https://assets.hardcover.app/edition/31482849/e35efceed6c2cc861ed43613d73291df44727a53.jpeg",
       "link": "https://hardcover.app/books/empire-of-pain"
-    },
-    {
-      "title": "Land",
-      "author": "Maggie O'Farrell",
-      "cover": "https://assets.hardcover.app/edition/32446261/23e454e318e1c225d6dc34c840d231d0a310ef78.jpeg",
-      "link": "https://hardcover.app/books/land-a-novel-2026"
     }
   ]
 }
