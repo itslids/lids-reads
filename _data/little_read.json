@@ -182,6 +182,15 @@
       ],
       "books": [
         {
+          "id": "hc-1563692",
+          "title": "Jack and Santa",
+          "author": "Mac Barnett",
+          "cover": "https://assets.hardcover.app/edition/31628329/ee000c35647e2a431b9f5d7c8d07278e91194e59.jpeg",
+          "pages": 81,
+          "note": "",
+          "date": "2026-12-21"
+        },
+        {
           "id": "hc-10594",
           "title": "The Berenstain Bears' Lemonade Stand",
           "author": "Mike Berenstain",
