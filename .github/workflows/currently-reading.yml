@@ -9,6 +9,12 @@ on:
 permissions:
   contents: write
 
+# If a second update starts while one is running, it waits for the first to finish
+# (then checks out the fresh data) instead of failing to push.
+concurrency:
+  group: currently-reading
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
