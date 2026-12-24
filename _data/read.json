@@ -2,6 +2,17 @@
   "year": 2026,
   "books": [
     {
+      "id": "hc-2406774",
+      "title": "You Will Not Kill Our Imagination",
+      "author": "Saeed Teebi",
+      "cover": "https://assets.hardcover.app/external_data/2459092/479ea435d1fa1285e1860cc03ddc7a931d16d6ee.jpeg",
+      "rating": 5.0,
+      "date": "2026-12-24",
+      "pages": 240,
+      "published": 2025,
+      "avg_rating": 5.0
+    },
+    {
       "id": "hc-999596",
       "title": "A Christmas Carol",
       "author": "Charles Dickens",
@@ -65,7 +76,7 @@
       "date": "2026-11-30",
       "pages": 0,
       "published": 2021,
-      "avg_rating": 3.64
+      "avg_rating": 3.65
     },
     {
       "id": "hc-2275229",
@@ -76,7 +87,7 @@
       "date": "2026-11-27",
       "pages": 208,
       "published": 2026,
-      "avg_rating": 3.99
+      "avg_rating": 4.0
     },
     {
       "id": "hc-2999449",
@@ -120,7 +131,7 @@
       "date": "2026-11-10",
       "pages": 361,
       "published": 2026,
-      "avg_rating": 4.2
+      "avg_rating": 4.21
     },
     {
       "id": "hc-45874",
@@ -164,7 +175,7 @@
       "date": "2026-10-29",
       "pages": 272,
       "published": 2026,
-      "avg_rating": 3.92
+      "avg_rating": 3.89
     },
     {
       "id": "220160849",
@@ -175,7 +186,7 @@
       "date": "2026-10-26",
       "pages": 304,
       "published": 2025,
-      "avg_rating": 4.12
+      "avg_rating": 4.13
     },
     {
       "id": "244969690",
@@ -186,7 +197,7 @@
       "date": "2026-10-22",
       "pages": 352,
       "published": 2026,
-      "avg_rating": 3.99
+      "avg_rating": 4.01
     },
     {
       "id": "243596291",
@@ -197,7 +208,7 @@
       "date": "2026-10-14",
       "pages": 372,
       "published": 2026,
-      "avg_rating": 4.07
+      "avg_rating": 4.08
     },
     {
       "id": "26893819",
@@ -329,7 +340,7 @@
       "date": "2026-08-24",
       "pages": 249,
       "published": 2025,
-      "avg_rating": 4.06
+      "avg_rating": 4.07
     },
     {
       "id": "7628",
@@ -461,7 +472,7 @@
       "date": "2026-07-11",
       "pages": 370,
       "published": 2010,
-      "avg_rating": 3.66
+      "avg_rating": 3.67
     },
     {
       "id": "36348525",
@@ -472,7 +483,7 @@
       "date": "2026-07-10",
       "pages": 305,
       "published": 2018,
-      "avg_rating": 3.77
+      "avg_rating": 3.76
     },
     {
       "id": "238227104",
@@ -486,6 +497,17 @@
       "avg_rating": 4.21
     },
     {
+      "id": "674155",
+      "title": "Chronicle of a Death Foretold",
+      "author": "Gabriel García Márquez",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1323027404l/674155.jpg",
+      "rating": 4.0,
+      "date": "2026-07-05",
+      "pages": 130,
+      "published": 1981,
+      "avg_rating": 3.86
+    },
+    {
       "id": "126262032",
       "title": "So Late in the Day",
       "author": "Claire Keegan",
@@ -495,17 +517,6 @@
       "pages": 128,
       "published": 2023,
       "avg_rating": 3.92
-    },
-    {
-      "id": "674155",
-      "title": "Chronicle of a Death Foretold",
-      "author": "Gabriel García Márquez",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1323027404l/674155.jpg",
-      "rating": 4.0,
-      "date": "2026-07-05",
-      "pages": 130,
-      "published": 1981,
-      "avg_rating": 3.85
     },
     {
       "id": "61022861",
@@ -582,7 +593,7 @@
       "date": "2026-06-18",
       "pages": 295,
       "published": 2026,
-      "avg_rating": 4.26
+      "avg_rating": 4.28
     },
     {
       "id": "6186357",
@@ -637,7 +648,7 @@
       "date": "2026-05-30",
       "pages": 240,
       "published": 2026,
-      "avg_rating": 3.23
+      "avg_rating": 3.24
     },
     {
       "id": "207571151",
@@ -736,7 +747,7 @@
       "date": "2026-04-30",
       "pages": 420,
       "published": 2003,
-      "avg_rating": 4.31
+      "avg_rating": 4.32
     },
     {
       "id": "157184735",
@@ -1033,7 +1044,7 @@
       "date": "2026-01-06",
       "pages": 227,
       "published": 1953,
-      "avg_rating": 3.93
+      "avg_rating": 3.94
     },
     {
       "id": "211004089",
@@ -1044,7 +1055,7 @@
       "date": "2026-01-03",
       "pages": 305,
       "published": 2025,
-      "avg_rating": 4.0
+      "avg_rating": 3.99
     },
     {
       "id": "52581895",
@@ -1055,7 +1066,7 @@
       "date": "2026-01-01",
       "pages": 335,
       "published": 2020,
-      "avg_rating": 3.49
+      "avg_rating": 3.47
     }
   ]
 }
