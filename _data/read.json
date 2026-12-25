@@ -2,6 +2,17 @@
   "year": 2026,
   "books": [
     {
+      "id": "hc-439667",
+      "title": "Empire of Pain",
+      "author": "Patrick Radden Keefe",
+      "cover": "https://assets.hardcover.app/edition/31482849/e35efceed6c2cc861ed43613d73291df44727a53.jpeg",
+      "rating": 4.5,
+      "date": "2026-12-25",
+      "pages": 560,
+      "published": 2019,
+      "avg_rating": 4.57
+    },
+    {
       "id": "hc-2406774",
       "title": "You Will Not Kill Our Imagination",
       "author": "Saeed Teebi",
@@ -35,17 +46,6 @@
       "avg_rating": 3.37
     },
     {
-      "id": "hc-436428",
-      "title": "A Separation",
-      "author": "Katie Kitamura",
-      "cover": "https://assets.hardcover.app/edition/25501584/a713658bc8a78c0dc1e82bae4d8c8fb741e89905.jpeg",
-      "rating": 4.0,
-      "date": "2026-12-07",
-      "pages": 241,
-      "published": 2017,
-      "avg_rating": 2.98
-    },
-    {
       "id": "hc-592143",
       "title": "All the Women in My Brain",
       "author": "Betty Gilpin",
@@ -55,6 +55,17 @@
       "pages": 256,
       "published": 2022,
       "avg_rating": 4.0
+    },
+    {
+      "id": "hc-436428",
+      "title": "A Separation",
+      "author": "Katie Kitamura",
+      "cover": "https://assets.hardcover.app/edition/25501584/a713658bc8a78c0dc1e82bae4d8c8fb741e89905.jpeg",
+      "rating": 4.0,
+      "date": "2026-12-07",
+      "pages": 241,
+      "published": 2017,
+      "avg_rating": 2.98
     },
     {
       "id": "hc-1603973",
@@ -208,7 +219,7 @@
       "date": "2026-10-14",
       "pages": 372,
       "published": 2026,
-      "avg_rating": 4.08
+      "avg_rating": 4.07
     },
     {
       "id": "26893819",
@@ -923,7 +934,7 @@
       "date": "2026-02-21",
       "pages": 127,
       "published": 1998,
-      "avg_rating": 3.74
+      "avg_rating": 3.73
     },
     {
       "id": "53138099",
