@@ -5,6 +5,12 @@
   "read_this_year": 98,
   "currently_reading": [
     {
+      "title": "Mrs. March",
+      "author": "Virginia Feito",
+      "cover": "https://assets.hardcover.app/external_data/3030050/cf9ac354c3f81a592e14864abc2a1e4ff2919f03.jpeg",
+      "link": "https://hardcover.app/books/mrs-march"
+    },
+    {
       "title": "Etna",
       "author": "Paul Yoon",
       "cover": "https://assets.hardcover.app/external_data/4200506/7d027c1f3e20d71c7fd9fdab85c423b8f84080a2.jpeg",
