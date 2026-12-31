@@ -2,6 +2,17 @@
   "year": 2026,
   "books": [
     {
+      "id": "hc-467363",
+      "title": "Mrs. March",
+      "author": "Virginia Feito",
+      "cover": "https://assets.hardcover.app/external_data/3030050/cf9ac354c3f81a592e14864abc2a1e4ff2919f03.jpeg",
+      "rating": 3.5,
+      "date": "2026-12-31",
+      "pages": 0,
+      "published": 2021,
+      "avg_rating": 3.49
+    },
+    {
       "id": "hc-1801896",
       "title": "On the Calculation of Volume (Book I)",
       "author": "Solvej Balle",
@@ -142,7 +153,7 @@
       "date": "2026-11-16",
       "pages": 362,
       "published": 1987,
-      "avg_rating": 3.91
+      "avg_rating": 3.9
     },
     {
       "id": "hc-2073053",
@@ -464,17 +475,6 @@
       "avg_rating": 3.38
     },
     {
-      "id": "238873074",
-      "title": "Vigil",
-      "author": "George Saunders",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1753151765l/238873074._SY475_.jpg",
-      "rating": 4.0,
-      "date": "2026-07-14",
-      "pages": 179,
-      "published": 2026,
-      "avg_rating": 3.44
-    },
-    {
       "id": "199635125",
       "title": "Rejection",
       "author": "Tony Tulathimutte",
@@ -484,6 +484,17 @@
       "pages": 272,
       "published": 2024,
       "avg_rating": 3.93
+    },
+    {
+      "id": "238873074",
+      "title": "Vigil",
+      "author": "George Saunders",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1753151765l/238873074._SY475_.jpg",
+      "rating": 4.0,
+      "date": "2026-07-14",
+      "pages": 179,
+      "published": 2026,
+      "avg_rating": 3.44
     },
     {
       "id": "7631105",
@@ -541,17 +552,6 @@
       "avg_rating": 3.91
     },
     {
-      "id": "238226942",
-      "title": "Yesteryear",
-      "author": "Caro Claire Burke",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1753932705l/238226942._SY475_.jpg",
-      "rating": 3.0,
-      "date": "2026-07-04",
-      "pages": 391,
-      "published": 2026,
-      "avg_rating": 3.75
-    },
-    {
       "id": "61022861",
       "title": "Foster",
       "author": "Claire Keegan",
@@ -561,6 +561,17 @@
       "pages": 128,
       "published": 2010,
       "avg_rating": 4.31
+    },
+    {
+      "id": "238226942",
+      "title": "Yesteryear",
+      "author": "Caro Claire Burke",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1753932705l/238226942._SY475_.jpg",
+      "rating": 3.0,
+      "date": "2026-07-04",
+      "pages": 391,
+      "published": 2026,
+      "avg_rating": 3.75
     },
     {
       "id": "58662236",
@@ -651,6 +662,17 @@
       "avg_rating": 4.16
     },
     {
+      "id": "240424526",
+      "title": "Half His Age",
+      "author": "Jennette McCurdy",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1765907278l/240424526._SY475_.jpg",
+      "rating": 2.0,
+      "date": "2026-05-30",
+      "pages": 240,
+      "published": 2026,
+      "avg_rating": 3.23
+    },
+    {
       "id": "36739755",
       "title": "Convenience Store Woman",
       "author": "Sayaka Murata",
@@ -660,17 +682,6 @@
       "pages": 163,
       "published": 2016,
       "avg_rating": 3.7
-    },
-    {
-      "id": "240424526",
-      "title": "Half His Age",
-      "author": "Jennette McCurdy",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1765907278l/240424526._SY475_.jpg",
-      "rating": 2.0,
-      "date": "2026-05-30",
-      "pages": 240,
-      "published": 2026,
-      "avg_rating": 3.24
     },
     {
       "id": "207571151",
