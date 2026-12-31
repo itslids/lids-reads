@@ -10,7 +10,7 @@
       "date": "2026-12-31",
       "pages": 160,
       "published": 2020,
-      "avg_rating": 3.75
+      "avg_rating": 3.73
     },
     {
       "id": "hc-439667",
@@ -87,7 +87,7 @@
       "date": "2026-12-03",
       "pages": 197,
       "published": 2025,
-      "avg_rating": 3.19
+      "avg_rating": 3.21
     },
     {
       "id": "hc-445227",
@@ -131,7 +131,7 @@
       "date": "2026-11-23",
       "pages": 400,
       "published": 2026,
-      "avg_rating": 3.98
+      "avg_rating": 3.94
     },
     {
       "id": "hc-374373",
@@ -197,7 +197,7 @@
       "date": "2026-10-29",
       "pages": 272,
       "published": 2026,
-      "avg_rating": 3.93
+      "avg_rating": 3.92
     },
     {
       "id": "220160849",
@@ -208,7 +208,7 @@
       "date": "2026-10-26",
       "pages": 304,
       "published": 2025,
-      "avg_rating": 4.09
+      "avg_rating": 4.1
     },
     {
       "id": "244969690",
@@ -241,7 +241,7 @@
       "date": "2026-10-12",
       "pages": 370,
       "published": 2016,
-      "avg_rating": 3.44
+      "avg_rating": 3.45
     },
     {
       "id": "40163119",
@@ -274,7 +274,7 @@
       "date": "2026-09-29",
       "pages": 160,
       "published": 2023,
-      "avg_rating": 3.87
+      "avg_rating": 3.89
     },
     {
       "id": "23453099",
@@ -340,7 +340,7 @@
       "date": "2026-09-04",
       "pages": 228,
       "published": 2022,
-      "avg_rating": 3.72
+      "avg_rating": 3.71
     },
     {
       "id": "71872930",
@@ -461,7 +461,7 @@
       "date": "2026-07-18",
       "pages": 336,
       "published": 2021,
-      "avg_rating": 3.37
+      "avg_rating": 3.38
     },
     {
       "id": "238873074",
@@ -483,7 +483,7 @@
       "date": "2026-07-14",
       "pages": 272,
       "published": 2024,
-      "avg_rating": 3.92
+      "avg_rating": 3.93
     },
     {
       "id": "7631105",
@@ -637,7 +637,7 @@
       "date": "2026-06-12",
       "pages": 337,
       "published": 2024,
-      "avg_rating": 3.62
+      "avg_rating": 3.63
     },
     {
       "id": "61884832",
@@ -780,7 +780,7 @@
       "date": "2026-04-24",
       "pages": 384,
       "published": 2023,
-      "avg_rating": 3.56
+      "avg_rating": 3.55
     },
     {
       "id": "239051491",
@@ -857,7 +857,7 @@
       "date": "2026-03-23",
       "pages": 304,
       "published": 2021,
-      "avg_rating": 3.47
+      "avg_rating": 3.46
     },
     {
       "id": "518848",
@@ -1000,7 +1000,7 @@
       "date": "2026-01-29",
       "pages": 338,
       "published": 2026,
-      "avg_rating": 3.78
+      "avg_rating": 3.79
     },
     {
       "id": "33375622",
@@ -1088,7 +1088,7 @@
       "date": "2026-01-01",
       "pages": 335,
       "published": 2020,
-      "avg_rating": 3.47
+      "avg_rating": 3.48
     }
   ]
 }

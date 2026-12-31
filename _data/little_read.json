@@ -31,6 +31,15 @@
       ],
       "books": [
         {
+          "id": "hc-1348061",
+          "title": "The Third Gilmore Girl",
+          "author": "Kelly Bishop",
+          "cover": "https://assets.hardcover.app/edition/31373035/d335423e4e1fccc3721aac22c6f8708e7290c8f1.jpeg",
+          "pages": 336,
+          "note": "",
+          "date": "2026-12-31"
+        },
+        {
           "id": "hc-446681",
           "title": "Dungeon Crawler Carl",
           "author": "Matt Dinniman",
@@ -171,6 +180,14 @@
       "name": "Turkey",
       "slug": "turkey",
       "reading": [
+        {
+          "id": "hc-1972204",
+          "title": "This Book Is Dangerous!",
+          "author": "Ben Clanton",
+          "cover": "https://assets.hardcover.app/edition/32134395/6b7b22ff026c197980ec6ff065ffebee433b5b11.jpeg",
+          "pages": 45,
+          "note": ""
+        },
         {
           "id": "hc-1948290",
           "title": "The Dragonet Prophecy: A Graphic Novel",
