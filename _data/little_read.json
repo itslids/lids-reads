@@ -182,6 +182,15 @@
       ],
       "books": [
         {
+          "id": "hc-2016125",
+          "title": "Dr. Seuss Graphic Novel: The Grinch Takes a Vacation: A Grinch Story",
+          "author": "Kaeti Vandorn",
+          "cover": "https://assets.hardcover.app/edition/32188943/efe56b863ee58611e445678e393cdb5dd8047545.jpeg",
+          "pages": 97,
+          "note": "",
+          "date": "2026-12-30"
+        },
+        {
           "id": "hc-1563692",
           "title": "Jack and Santa",
           "author": "Mac Barnett",
