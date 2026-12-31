@@ -2,6 +2,17 @@
   "year": 2026,
   "books": [
     {
+      "id": "hc-1801896",
+      "title": "On the Calculation of Volume (Book I)",
+      "author": "Solvej Balle",
+      "cover": "https://assets.hardcover.app/edition/31587092/87ad151b8936a6b0c71ebeb25dd1e3a9c1aca925.jpeg",
+      "rating": 3.5,
+      "date": "2026-12-31",
+      "pages": 160,
+      "published": 2020,
+      "avg_rating": 3.75
+    },
+    {
       "id": "hc-439667",
       "title": "Empire of Pain",
       "author": "Patrick Radden Keefe",
@@ -46,17 +57,6 @@
       "avg_rating": 3.37
     },
     {
-      "id": "hc-592143",
-      "title": "All the Women in My Brain",
-      "author": "Betty Gilpin",
-      "cover": "https://assets.hardcover.app/edition/30560041/59808040._SX98_.jpg",
-      "rating": 3.5,
-      "date": "2026-12-07",
-      "pages": 256,
-      "published": 2022,
-      "avg_rating": 4.0
-    },
-    {
       "id": "hc-436428",
       "title": "A Separation",
       "author": "Katie Kitamura",
@@ -66,6 +66,17 @@
       "pages": 241,
       "published": 2017,
       "avg_rating": 2.98
+    },
+    {
+      "id": "hc-592143",
+      "title": "All the Women in My Brain",
+      "author": "Betty Gilpin",
+      "cover": "https://assets.hardcover.app/edition/30560041/59808040._SX98_.jpg",
+      "rating": 3.5,
+      "date": "2026-12-07",
+      "pages": 256,
+      "published": 2022,
+      "avg_rating": 4.0
     },
     {
       "id": "hc-1603973",
@@ -453,17 +464,6 @@
       "avg_rating": 3.37
     },
     {
-      "id": "199635125",
-      "title": "Rejection",
-      "author": "Tony Tulathimutte",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1757697215l/199635125._SY475_.jpg",
-      "rating": 5.0,
-      "date": "2026-07-14",
-      "pages": 272,
-      "published": 2024,
-      "avg_rating": 3.92
-    },
-    {
       "id": "238873074",
       "title": "Vigil",
       "author": "George Saunders",
@@ -473,6 +473,17 @@
       "pages": 179,
       "published": 2026,
       "avg_rating": 3.44
+    },
+    {
+      "id": "199635125",
+      "title": "Rejection",
+      "author": "Tony Tulathimutte",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1757697215l/199635125._SY475_.jpg",
+      "rating": 5.0,
+      "date": "2026-07-14",
+      "pages": 272,
+      "published": 2024,
+      "avg_rating": 3.92
     },
     {
       "id": "7631105",
@@ -530,17 +541,6 @@
       "avg_rating": 3.91
     },
     {
-      "id": "61022861",
-      "title": "Foster",
-      "author": "Claire Keegan",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1733564724l/61022861._SY475_.jpg",
-      "rating": 5.0,
-      "date": "2026-07-04",
-      "pages": 128,
-      "published": 2010,
-      "avg_rating": 4.31
-    },
-    {
       "id": "238226942",
       "title": "Yesteryear",
       "author": "Caro Claire Burke",
@@ -550,6 +550,17 @@
       "pages": 391,
       "published": 2026,
       "avg_rating": 3.75
+    },
+    {
+      "id": "61022861",
+      "title": "Foster",
+      "author": "Claire Keegan",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1733564724l/61022861._SY475_.jpg",
+      "rating": 5.0,
+      "date": "2026-07-04",
+      "pages": 128,
+      "published": 2010,
+      "avg_rating": 4.31
     },
     {
       "id": "58662236",

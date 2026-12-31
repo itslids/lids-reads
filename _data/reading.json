@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "year": 2026,
   "goal": 100,
-  "read_this_year": 98,
+  "read_this_year": 99,
   "currently_reading": [
     {
       "title": "Mrs. March",
@@ -15,12 +15,6 @@
       "author": "Paul Yoon",
       "cover": "https://assets.hardcover.app/external_data/4200506/7d027c1f3e20d71c7fd9fdab85c423b8f84080a2.jpeg",
       "link": "https://hardcover.app/books/etna"
-    },
-    {
-      "title": "On the Calculation of Volume (Book I)",
-      "author": "Solvej Balle",
-      "cover": "https://assets.hardcover.app/edition/31587092/87ad151b8936a6b0c71ebeb25dd1e3a9c1aca925.jpeg",
-      "link": "https://hardcover.app/books/on-the-calculation-of-volume-book-i"
     }
   ]
 }
