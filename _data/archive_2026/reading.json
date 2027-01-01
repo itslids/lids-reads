@@ -1,0 +1,14 @@
+{
+  "updated": "2026-12-31",
+  "year": 2026,
+  "goal": 100,
+  "read_this_year": 100,
+  "currently_reading": [
+    {
+      "title": "Etna",
+      "author": "Paul Yoon",
+      "cover": "https://assets.hardcover.app/external_data/4200506/7d027c1f3e20d71c7fd9fdab85c423b8f84080a2.jpeg",
+      "link": "https://hardcover.app/books/etna"
+    }
+  ]
+}

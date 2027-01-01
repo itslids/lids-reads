@@ -24,7 +24,7 @@ from zoneinfo import ZoneInfo
 
 API = "https://api.hardcover.app/v1/graphql"
 GOAL = 100
-YEAR = datetime.now(timezone.utc).year
+YEAR = datetime.now(ZoneInfo("America/Denver")).year  # Lindsey's year, not UTC (UTC flipped the site at 5 PM MT on Dec 31, 2026)
 OUT = os.path.join(os.path.dirname(__file__), "..", "_data", "reading.json")
 READ_OUT = os.path.join(os.path.dirname(__file__), "..", "_data", "read.json")
 MANUAL = os.path.join(os.path.dirname(__file__), "..", "_data", "read_manual.json")

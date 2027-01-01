@@ -1,0 +1,312 @@
+{
+  "kids": [
+    {
+      "name": "Banana",
+      "slug": "banana",
+      "reading": [
+        {
+          "id": "hc-374481",
+          "title": "Lord of the Flies",
+          "author": "William Golding",
+          "cover": "https://assets.hardcover.app/editions/5311461/6685526815468095-8016155.jpg",
+          "pages": 208,
+          "note": ""
+        },
+        {
+          "id": "hc-514157",
+          "title": "One Dark Window",
+          "author": "Rachel Gillig",
+          "cover": "https://assets.hardcover.app/edition/30466627/28a7a2d3-e49d-4722-9c60-1aad9cc39435.jpg",
+          "pages": 421,
+          "note": ""
+        },
+        {
+          "id": "hc-183545",
+          "title": "Empire of Storms",
+          "author": "Sarah J. Maas",
+          "cover": "https://assets.hardcover.app/edition/1604689/f02307da-ee07-49e1-bf36-eefcddbe156f.jpg",
+          "pages": 689,
+          "note": ""
+        }
+      ],
+      "books": [
+        {
+          "id": "hc-1348061",
+          "title": "The Third Gilmore Girl",
+          "author": "Kelly Bishop",
+          "cover": "https://assets.hardcover.app/edition/31373035/d335423e4e1fccc3721aac22c6f8708e7290c8f1.jpeg",
+          "pages": 336,
+          "note": "",
+          "date": "2026-12-31"
+        },
+        {
+          "id": "hc-446681",
+          "title": "Dungeon Crawler Carl",
+          "author": "Matt Dinniman",
+          "cover": "https://assets.hardcover.app/edition/31601422/3a01ea07-01f4-45a2-9940-6fc7e00e0d08.jpeg",
+          "pages": 450,
+          "note": "",
+          "date": "2026-12-19"
+        },
+        {
+          "id": "hc-428990",
+          "title": "Destroy Me",
+          "author": "Tahereh Mafi",
+          "cover": "https://assets.hardcover.app/edition/26811149/369e18a0-a34d-48c6-97a2-ff65755219fb.jpg",
+          "pages": 111,
+          "note": "",
+          "date": "2026-11-16"
+        },
+        {
+          "id": "hc-379288",
+          "title": "Shatter Me",
+          "author": "Tahereh Mafi",
+          "cover": "https://assets.hardcover.app/editions/30460178/627316130272577.jpg",
+          "pages": 339,
+          "note": "",
+          "date": "2026-11-16"
+        },
+        {
+          "id": "hc-204230",
+          "title": "Stargirl",
+          "author": "Jerry Spinelli",
+          "cover": "https://assets.hardcover.app/edition/32439948/30e7ec98-9f73-4a1b-9a3a-b7ff183ecab5.jpg",
+          "pages": 208,
+          "note": "",
+          "date": "2026-11-11"
+        },
+        {
+          "id": "hc-228700",
+          "title": "The Cheerleaders",
+          "author": "Kara Thomas",
+          "cover": "https://assets.hardcover.app/edition/5635237/106c9d009bbf2f8157254b3b9af3ec101b4b57d8.jpeg",
+          "pages": 402,
+          "note": "",
+          "date": "2026-11-07"
+        },
+        {
+          "id": "hc-548931",
+          "title": "Crank Palace",
+          "author": "James Dashner",
+          "cover": "https://assets.hardcover.app/external_data/32091463/a43d4245b8e1c01cb74b4b223ab78637817c8324.jpeg",
+          "pages": 109,
+          "note": "",
+          "date": "2026-11-07"
+        },
+        {
+          "id": "hc-382513",
+          "title": "A Good Girl's Guide to Murder",
+          "author": "Holly Jackson",
+          "cover": "https://assets.hardcover.app/book_mappings/7333023/4a5ee001a76a4b65b15e72d16bd8034c4357f5b0.jpeg",
+          "pages": 370,
+          "note": "",
+          "date": "2026-11-07"
+        },
+        {
+          "id": "hc-277804",
+          "title": "The Kill Order",
+          "author": "James Dashner",
+          "cover": "https://assets.hardcover.app/external_data/61838742/efbb2199a4e6b3c0dc5c1ed7b2f18691635adba3.jpeg",
+          "pages": 369,
+          "note": "",
+          "date": "2026-11-07"
+        },
+        {
+          "id": "hc-39629",
+          "title": "Throne of Glass",
+          "author": "Sarah J. Maas",
+          "cover": "https://assets.hardcover.app/external_data/4286546/eac1d89a354b14f570ccb7add77c89977bd16d58.jpeg",
+          "pages": 406,
+          "note": "",
+          "date": "2026-11-07"
+        },
+        {
+          "id": "hc-283659",
+          "title": "Crown of Midnight",
+          "author": "Sarah J. Maas",
+          "cover": "https://assets.hardcover.app/edition/30654499/7f8c63af-0557-4e2d-9197-26400cf4fa49.jpg",
+          "pages": 418,
+          "note": "",
+          "date": "2026-11-07"
+        },
+        {
+          "id": "hc-1363844",
+          "title": "Heir of Fire",
+          "author": "Sarah J. Maas",
+          "cover": "https://assets.hardcover.app/external_data/4194992/6d242859f3c7059502d607a62fbbef6b55294951.jpeg",
+          "pages": 565,
+          "note": "",
+          "date": "2026-11-07"
+        },
+        {
+          "id": "hc-10265",
+          "title": "The Death Cure",
+          "author": "James Dashner",
+          "cover": "https://assets.hardcover.app/edition/17097412/f2b1ff99d57b802e812c8ac22e9c86ca36ad8efb.jpeg",
+          "pages": 354,
+          "note": "",
+          "date": "2026-11-07"
+        },
+        {
+          "id": "hc-444942",
+          "title": "The Scorch Trials",
+          "author": "James Dashner",
+          "cover": "https://assets.hardcover.app/books/427461/10107832-L.jpg",
+          "pages": 370,
+          "note": "",
+          "date": "2026-11-07"
+        },
+        {
+          "id": "hc-109009",
+          "title": "The Maze Runner",
+          "author": "James Dashner",
+          "cover": "https://assets.hardcover.app/external_data/26411958/a18272ac5c72149702f9c3089b4929ccb1387b7e.jpeg",
+          "pages": 386,
+          "note": "",
+          "date": "2026-11-07"
+        },
+        {
+          "id": "hc-153090",
+          "title": "Queen of Shadows",
+          "author": "Sarah J. Maas",
+          "cover": "https://assets.hardcover.app/edition/23725784/fcaf4d239b8ae92a2dee5b6647aac5b609edb737.jpeg",
+          "pages": 672,
+          "note": "",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "name": "Turkey",
+      "slug": "turkey",
+      "reading": [
+        {
+          "id": "hc-1972204",
+          "title": "This Book Is Dangerous!",
+          "author": "Ben Clanton",
+          "cover": "https://assets.hardcover.app/edition/32134395/6b7b22ff026c197980ec6ff065ffebee433b5b11.jpeg",
+          "pages": 45,
+          "note": ""
+        },
+        {
+          "id": "hc-1948290",
+          "title": "The Dragonet Prophecy: A Graphic Novel",
+          "author": "Tui T. Sutherland",
+          "cover": "https://assets.hardcover.app/edition/30858311/85ffd086f22f5006ede40a2e69b4810a7ec92813.jpeg",
+          "pages": 224,
+          "note": ""
+        }
+      ],
+      "books": [
+        {
+          "id": "hc-2016125",
+          "title": "Dr. Seuss Graphic Novel: The Grinch Takes a Vacation: A Grinch Story",
+          "author": "Kaeti Vandorn",
+          "cover": "https://assets.hardcover.app/edition/32188943/efe56b863ee58611e445678e393cdb5dd8047545.jpeg",
+          "pages": 97,
+          "note": "",
+          "date": "2026-12-30"
+        },
+        {
+          "id": "hc-1563692",
+          "title": "Jack and Santa",
+          "author": "Mac Barnett",
+          "cover": "https://assets.hardcover.app/edition/31628329/ee000c35647e2a431b9f5d7c8d07278e91194e59.jpeg",
+          "pages": 81,
+          "note": "",
+          "date": "2026-12-21"
+        },
+        {
+          "id": "hc-10594",
+          "title": "The Berenstain Bears' Lemonade Stand",
+          "author": "Mike Berenstain",
+          "cover": "https://assets.hardcover.app/external_data/60861410/47fa0d5bcd443ee0d1e6bb315698793b25012693.jpeg",
+          "pages": 32,
+          "note": "",
+          "date": "2026-12-15"
+        },
+        {
+          "id": "hc-2161862",
+          "title": "The Invisible Parade",
+          "author": "Leigh Bardugo",
+          "cover": "https://assets.hardcover.app/edition/32426195/f2c1caabf85b088c2433151864fdaee4e6f04b5d.jpeg",
+          "pages": 60,
+          "note": "",
+          "date": "2026-12-13"
+        },
+        {
+          "id": "hc-427305",
+          "title": "How the Grinch Stole Christmas!",
+          "author": "Dr. Seuss",
+          "cover": "https://assets.hardcover.app/edition/13824978/c0b65960-6d1d-4688-bc8f-943918e9ce5f.jpg",
+          "pages": 64,
+          "note": "",
+          "date": "2026-12-13"
+        },
+        {
+          "id": "hc-1447736",
+          "title": "Pizza and Taco: Too Cool for School",
+          "author": "Stephen Shaskan",
+          "cover": "https://assets.hardcover.app/edition/31488779/afde64a8b6780e1a380dddd0e72d94909966569a.jpeg",
+          "pages": 73,
+          "note": "",
+          "date": "2026-12-13"
+        },
+        {
+          "id": "hc-2377769",
+          "title": "Cheer Up: An Acorn Book",
+          "author": "Heather Ayris Burnell",
+          "cover": "https://assets.hardcover.app/edition/32641081/529790bdcec2da22583bc655b6f4d99ddb0b887c.jpeg",
+          "pages": 0,
+          "note": "",
+          "date": "2026-12-13"
+        },
+        {
+          "id": "hc-1322887",
+          "title": "Sparkly New Friends: An Acorn Book",
+          "author": "Heather Ayris Burnell",
+          "cover": "https://assets.hardcover.app/edition/31820055/504d136904b26ee9c6826ff3604d91dfd256e437.jpeg",
+          "pages": 64,
+          "note": "",
+          "date": "2026-12-12"
+        },
+        {
+          "id": "hc-3154652",
+          "title": "I Am Oogie Boogie",
+          "author": "Matthew J. Gilbert",
+          "cover": "https://assets.hardcover.app/external_data/4784219/f6c882a13fecbc4d4dc9e67fd19b91fb959b707a.jpeg",
+          "pages": 24,
+          "note": "",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "hc-1465151",
+          "title": "Leina and the Lord of the Toadstools",
+          "author": "Myriam Dahman",
+          "cover": "https://assets.hardcover.app/edition/31509896/48d01f4348dda5fd52a331235629ea81bba0dadc.jpeg",
+          "pages": 48,
+          "note": "",
+          "date": "2026-11-21"
+        },
+        {
+          "id": "hc-617144",
+          "title": "The Three Billy Goats Gruff",
+          "author": "Mac Barnett",
+          "cover": "https://assets.hardcover.app/edition/30590746/ca3dc6f981f63f5407368abad783d05441864e82.jpeg",
+          "pages": 48,
+          "note": "",
+          "date": "2026-11-07"
+        },
+        {
+          "id": "hc-167447",
+          "title": "I Want My Hat Back",
+          "author": "Jon Klassen",
+          "cover": "https://assets.hardcover.app/edition/30404263/984960408aa5dd8a85d83dcbcd67b2dc903169a4.jpeg",
+          "pages": 39,
+          "note": "",
+          "date": "2026-11-07"
+        }
+      ]
+    }
+  ]
+}
