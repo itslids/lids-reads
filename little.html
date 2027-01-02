@@ -43,13 +43,15 @@ permalink: /little/
     {% endfor %}
   </ul>
   {% endif %}
-  <div class="now-head little-head">
-    <h3 class="little-sub">Finished</h3>
-    <p class="goal"><span class="goal-num">{{ k.books.size }}</span> {% if k.books.size == 1 %}book{% else %}books{% endif %}</p>
-  </div>
   {% if k.books.size > 0 %}
+  {% assign by_year = k.books | group_by_exp: "b", "b.date | slice: 0, 4" %}
+  {% for yr in by_year %}
+  <div class="now-head little-head">
+    <h3 class="little-sub">Finished in {{ yr.name }}</h3>
+    <p class="goal"><span class="goal-num">{{ yr.items.size }}</span> {% if yr.items.size == 1 %}book{% else %}books{% endif %}</p>
+  </div>
   <ol class="cards little-cards">
-    {% for b in k.books %}
+    {% for b in yr.items %}
     <li class="card">
       <div class="card-inner">
         {% include cover.html src=b.cover title=b.title size="small" %}
@@ -66,7 +68,9 @@ permalink: /little/
     </li>
     {% endfor %}
   </ol>
+  {% endfor %}
   {% else %}
+  <div class="now-head little-head"><h3 class="little-sub">Finished</h3></div>
   <p class="empty little-cards">Nothing here yet. The next coffee date is coming.</p>
   {% endif %}
 </section>
