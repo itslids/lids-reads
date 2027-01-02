@@ -22,6 +22,15 @@ permalink: /little/
   {% assign intro = site.data.little_intros[k.slug] %}
   {% if intro %}{% if intro.text %}{% assign intro_label = intro.label %}{% assign intro_text = intro.text %}{% else %}{% capture intro_label %}A note from {{ k.name }}:{% endcapture %}{% assign intro_text = intro %}{% endif %}
   <div class="kid-intro"><p class="kid-intro-label">{{ intro_label }}</p>{{ intro_text | markdownify }}</div>{% endif %}
+  {% assign g = site.data.little_goals[k.slug] %}
+  {% if g %}{% assign gy = g.year | append: "" %}{% assign done = 0 %}
+  {% for b in k.books %}{% assign by = b.date | slice: 0, 4 %}{% if by == gy %}{% assign done = done | plus: 1 %}{% endif %}{% endfor %}
+  {% assign pct = done | times: 100 | divided_by: g.goal %}{% if pct > 100 %}{% assign pct = 100 %}{% endif %}
+  <div class="goal kid-goal" title="{{ done }} of {{ g.goal }} books finished in {{ gy }}">
+    <span class="goal-bar"><span style="width: {{ pct }}%"></span></span>
+    <span><span class="goal-num">{{ done }} of {{ g.goal }}</span> books in {{ gy }}</span>
+  </div>
+  {% endif %}
   {% if k.reading and k.reading.size > 0 %}
   <h3 class="little-sub">Reading now</h3>
   <ul class="shelf little-shelf">

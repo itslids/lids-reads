@@ -1,0 +1,5 @@
+# Yearly reading goals on the Little Lids page, keyed by the kid's slug.
+# The bar counts books on that kid's Finished list dated in that year.
+banana:
+  year: 2027
+  goal: 25
