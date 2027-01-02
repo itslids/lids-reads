@@ -46,10 +46,11 @@ permalink: /little/
   {% if k.books.size > 0 %}
   {% assign by_year = k.books | group_by_exp: "b", "b.date | slice: 0, 4" %}
   {% for yr in by_year %}
-  <div class="now-head little-head">
+  <details class="little-year"{% if forloop.first %} open{% endif %}>
+  <summary class="now-head little-head">
     <h3 class="little-sub">Finished in {{ yr.name }}</h3>
     <p class="goal"><span class="goal-num">{{ yr.items.size }}</span> {% if yr.items.size == 1 %}book{% else %}books{% endif %}</p>
-  </div>
+  </summary>
   <ol class="cards little-cards">
     {% for b in yr.items %}
     <li class="card">
@@ -68,6 +69,7 @@ permalink: /little/
     </li>
     {% endfor %}
   </ol>
+  </details>
   {% endfor %}
   {% else %}
   <div class="now-head little-head"><h3 class="little-sub">Finished</h3></div>

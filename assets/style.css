@@ -200,6 +200,12 @@ nav a:hover, nav a:focus-visible { color: var(--accent); text-decoration: underl
 .kid-intro { max-width: 62ch; margin: 0 0 28px; font-size: 17px; line-height: 1.6; }
 .kid-intro p { margin: 0 0 12px; }
 .kid-intro .kid-intro-label { font-family: var(--display); font-style: italic; font-weight: 600; font-size: 21px; color: var(--accent); margin-bottom: 8px; }
+.little-year > summary { list-style: none; cursor: pointer; }
+.little-year > summary::-webkit-details-marker { display: none; }
+.little-year > summary .little-sub::before { content: "\25B8"; display: inline-block; width: 1em; color: var(--gilt); transition: transform .15s; }
+.little-year[open] > summary .little-sub::before { transform: rotate(90deg); }
+.little-year > summary:hover .little-sub { color: var(--accent); }
+.little-year:not([open]) > summary { margin-bottom: 24px; }
 .kid-goal { margin: -8px 0 28px; }
 .little-sub { font-family: var(--display); font-weight: 600; font-size: 24px; line-height: 1.1; margin: 0 0 14px; }
 .little-shelf { margin-bottom: 30px; }
